@@ -18,9 +18,9 @@ function All_Component() {
             <Experiance /> 
             <Services />
             <Portfolio />
-            <Contact />
+            {/* <Contact />
             <Last />
-            <Nav /> 
+            <Nav />  */}
         </>
     );
 }
