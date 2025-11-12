@@ -1,3 +1,6 @@
+
+// All_Component.jsx
+
 import React from "react";
 import Hii from "./Hii";
 import About_me from "./About_me";
@@ -18,8 +21,8 @@ function All_Component() {
             <Experiance /> 
             <Services />
             <Portfolio />
-            {/* <Contact />
-            <Last />
+            <Contact />
+            {/* <Last />
             <Nav />  */}
         </>
     );
